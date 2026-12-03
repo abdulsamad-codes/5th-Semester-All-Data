@@ -1,0 +1,61 @@
+Name: Abdul Samad
+Date: 3 December 2026
+
+Task 1: Install the Modern Tools
+
+1. Did pip install Poetry as a library your project can import, or as a tool you run from the terminal?
+Answer: It installs Poetry as a tool to run from the terminal, not as a library for the project to import.
+
+2. Does poetry --version tell you which Python version Poetry is running under?
+Answer: No, it shows the version of Poetry itself, not the Python version it is running under.
+
+
+Task 2: Poetry - Dependency Management That Builds Too
+
+1. How many packages does poetry.lock list? Does it list requests only, or also its dependencies?
+Answer: It lists 5 packages: requests and the libraries it depends on, including certifi,
+charset-normalizer, idna, and urllib3.
+
+2. What is the difference between pyproject.toml and poetry.lock? Which one goes in the repository, and why?
+Answer: pyproject.toml stores the project details and dependency version ranges, while poetry.lock
+stores the exact versions. Both go in the repository so everyone installs the same packages.
+
+3. Why is it useful for poetry install to use the exact versions in poetry.lock?
+Answer: It makes sure everyone on the team installs the same package versions, so the project
+works the same for everyone and newer releases do not unexpectedly change it.
+
+
+Task 3: PDM - The Tool That Chooses Its Own Backend
+
+1. Compare the pyproject.toml files from poetry_demo and pdm_demo. What section is different?
+Answer: Both use [project] for project details. Poetry has [tool.poetry] and uses poetry-core,
+while PDM has [tool.pdm] and uses pdm-backend in [build-system].
+
+2. Can PDM also build wheel files and upload distributions to PyPI?
+Answer: Yes, PDM can also build wheel files and publish distributions to PyPI.
+
+3. In one sentence, what is the main difference between Poetry and PDM?
+Answer: Poetry uses its own poetry-core backend, while PDM lets you choose a build backend.
+
+
+Task 4: build - The Tool That Only Builds
+
+1. What does python -m build do? Does it install project dependencies or only build dependencies?
+Answer: It creates an isolated environment with the build dependencies listed in [build-system],
+then builds the package. It does not install runtime dependencies such as requests.
+
+2. How is build different from poetry install?
+Answer: build builds the package using the configured backend and does not manage project
+dependencies or virtual environments; poetry install installs the project's dependencies.
+
+3. What is the difference between the .tar.gz file and the .whl file in dist/?
+Answer: The .tar.gz is a source distribution containing the source and package metadata. The
+.whl is a built package that pip can install without building it first.
+
+
+Task 5: The Decision
+
+I would choose PDM to manage dependencies because it records them in pyproject.toml and locks
+their exact versions in pdm.lock. I would also use PDM to build the wheel, since it can build
+distributions and lets me choose a build backend. This is a good fit because one tool handles
+both dependency management and building while keeping the backend flexible.

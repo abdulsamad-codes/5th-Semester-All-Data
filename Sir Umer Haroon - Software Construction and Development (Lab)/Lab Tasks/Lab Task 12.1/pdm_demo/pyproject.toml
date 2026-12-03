@@ -1,0 +1,19 @@
+[project]
+name = "AbdulSamad"
+version = "0.1.0"
+description = "nothing"
+authors = [
+    {name = "Abdul Samad", email = "ok"},
+]
+dependencies = []
+requires-python = ">=3.14"
+readme = "README.md"
+license = "no"
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
