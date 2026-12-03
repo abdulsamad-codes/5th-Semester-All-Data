@@ -1,0 +1,20 @@
+Git tags:
+v1.0.0
+v1.1.0
+v1.1.1
+v1.1.2
+
+Git history:
+*   9c395c6 (HEAD -> main) Merge hotfix-1.1.2 into main
+|\
+| * 0f30518 (tag: v1.1.2, hotfix-1.1.2) Apply passing grade fix to 1.1.x
+| | * 0163d7c (feature-1.2.0) Begin development of per-subject grade labels
+| |/
+|/|
+* | e844d57 (tag: v1.1.1) Update release notes for v1.1.1
+* | 2a7db80 Fix passing grade boundary
+|/
+* 8b83ae9 (tag: v1.1.0) Update release notes for v1.1.0
+* 579abb6 Add support for five subjects
+* 33692b5 (tag: v1.0.0) Add release notes for v1.0.0
+* 6aa598a Initial commit: Student Grade Calculator v1.0.0
