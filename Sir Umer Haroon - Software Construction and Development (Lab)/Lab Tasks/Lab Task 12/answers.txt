@@ -1,0 +1,49 @@
+Name : Abdul Samad
+Date: December 3, 2026
+
+
+Task 1
+1. Where did requests get installed? (Hint: run pip show requests and look at the Location
+line.)
+Answer: The requests is installed in the .venv\Lib\site-packages 
+2. Does the installation belong to a specific project, or to the whole machine?
+Answer: The intallation belongs to the specific project.
+3. If you had another Python project on this same machine, would it also be able to use
+requests without installing it again?
+Answer: NO, because the requests is installed in the venv so no other project can access it 
+
+
+
+
+Task 2
+
+1. What did python3 -m venv .venv actually create? (Hint: look inside the .venv folder using
+the command from the Platform Notes table.)
+Answer: The command actually created a separate virtual environment for that specific directory.
+2. When you activated the environment, what changed about where Python looks for
+packages?
+Answer: The location of the installed packages is changed because we have changed the virutal environment.
+3. Why does this solve the "Project A vs Project B" conflict?
+Answer: This solves the problem because both projects will be getting their own environments. 
+
+
+Task 3
+
+1. What does requirements.txt contain that pip install requests alone does not?
+Answer: Because the reqeuests package needs that requirements for its working so all are present in the requirements.txt although it was not typed explicitly.
+2. Why is it important that the versions are exact (==) and not just "the latest"?
+Answer: Because to work on many and different operating systems so the packages should be of same versions.
+3. What would happen if your teammate ran pip install requests instead of pip install -
+r requirements.txt?
+Answer: It will only install the requests and by install requirementstxt so it will install all the required packages.
+
+
+Task 4
+
+1. What did make actually do? Did it install anything? Did it compile anything?
+Answer: GNU Make read the Makefile and ran the command in the run rule: python3 hello.py. It did not install anything or compile the Python script.
+2. What is the difference between what make did and what pip did in Task 1?
+Answer: pip installed the requests library. Make ran a command that I defined in the Makefile.
+3. The Makefile says "to run, do this command." Is that the same job as "install the libraries this project needs"? Why or why not?
+Answer: No. The Makefile tells Make which command to run, while installing libraries adds dependencies to the Python environment. They are different jobs.
+

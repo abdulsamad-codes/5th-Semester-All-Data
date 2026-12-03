@@ -1,0 +1,49 @@
+Name: ____________________
+Date: ____________________
+
+Task 1
+
+1. Where did requests get installed?
+Answer: It was installed in the active Python environment's site-packages folder, under .venv\Lib\site-packages.
+
+2. Does the installation belong to a specific project, or to the whole machine?
+Answer: This copy of requests belongs to the project environment, rather than being available to every project on the computer.
+
+3. If you had another Python project on this same machine, would it also be able to use requests without installing it again?
+Answer: Not from its own separate environment. That project would need requests installed in its environment too.
+
+
+Task 2
+
+1. What did python3 -m venv .venv actually create?
+Answer: It made a separate Python environment folder for Project A, including its own Python tools and space for installed packages.
+
+2. When you activated the environment, what changed about where Python looks for packages?
+Answer: Python began using the environment's interpreter and checking that environment for packages before using the machine-wide installation.
+
+3. Why does this solve the "Project A vs Project B" conflict?
+Answer: Each project can keep its own environment and its own requests version, so installing one version for Project A does not replace Project B's version.
+
+
+Task 3
+
+1. What does requirements.txt contain that pip install requests alone does not?
+Answer: It lists the installed packages and their exact versions, including packages that requests depends on.
+
+2. Why is it important that the versions are exact (==) and not just "the latest"?
+Answer: Exact versions help different people recreate the same package setup, instead of potentially installing newer versions that behave differently.
+
+3. What would happen if your teammate ran pip install requests instead of pip install -r requirements.txt?
+Answer: They would get a version of requests selected by pip, but not necessarily the same pinned versions of requests and its dependencies recorded in the file.
+
+
+Task 4
+
+1. What did make actually do? Did it install anything? Did it compile anything?
+Answer: Make looked up the run rule in the Makefile and launched python3 hello.py. It did not install a library or compile the script.
+
+2. What is the difference between what make did and what pip did in Task 1?
+Answer: pip placed the requests package into the Python environment. Make followed an instruction in the Makefile to run a command.
+
+3. The Makefile says "to run, do this command." Is that the same job as "install the libraries this project needs"? Why or why not?
+Answer: No. One instruction starts a program, while installing libraries adds software the program may need. Running a command does not by itself install those dependencies.
